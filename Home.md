@@ -9,4 +9,7 @@ Welcome to the flow wiki!
   + [Flow wiki](https://github.com/kurino/flow/wiki/Home)
   + [Flow git](https://github.com/kurino/flow)
   + [SmartDoc](http://www.xmlsmartdoc.org/)
+<!--
   + [Flow-0.99j - LaTeX 用フローチャート作成ソフト](http://hashi4.civil.tohoku.ac.jp/~bear/bear-collections/flowch.html)
+-->
+  + ~~Flow-0.99j - LaTeX 用フローチャート作成ソフト~~
