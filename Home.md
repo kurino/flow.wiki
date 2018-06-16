@@ -16,4 +16,4 @@ Welcome to the flow wiki!
   + [Flow-0.99j - LaTeX 用フローチャート作成ソフト](http://hashi4.civil.tohoku.ac.jp/~bear/bear-collections/flowch.html)
 -->
   + ~~Flow-0.99j - LaTeX 用フローチャート作成ソフト~~
-  + [low.exe --- LaTeXの picture環境 のフローチャートを生成する](http://konoyonohana.blog.fc2.com/blog-entry-88.html)
+  + [Flow.exe --- LaTeXの picture環境 のフローチャートを生成する](http://konoyonohana.blog.fc2.com/blog-entry-88.html)
